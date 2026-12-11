@@ -1,0 +1,14 @@
+{
+  "formatVersion": 1,
+  "modules": [
+    {
+      "id": "org.example.counter",
+      "title": "Счётчик",
+      "description": "Считает нажатия, сохраняет результат и может напомнить о нём через пять секунд.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "sha256": "50276620a56a4d4d7394291d217c2e0de0a0aa6ffd3cf99705d67494784ba274",
+      "size": 171261
+    }
+  ]
+}
