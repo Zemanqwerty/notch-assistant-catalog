@@ -18,6 +18,24 @@
       "apiVersion": 1,
       "sha256": "dc0396d57d81b1528096e2ce4b16311054fe4f4bc89258e12d3428db1bacfc01",
       "size": 598285
+    },
+    {
+      "id": "dev.notchassistant.ssh-tunnels",
+      "title": "SSH-туннели",
+      "description": "Сохраните локальный SSH-туннель из команды ssh -L или заполните форму. Подключайте и отключайте профили одной кнопкой.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "sha256": "8274f69f6d8737c5073ae216b99bdfbddaa6289a5bc1416be910105951e798b7",
+      "size": 817180
+    },
+    {
+      "id": "dev.notchassistant.menu-bar",
+      "title": "Иконки строки меню",
+      "description": "Переместите редко используемые иконки влево от разделителя. Стрелка в строке меню скрывает и раскрывает всю группу.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "sha256": "32aac0101637ba137ac239df6a13a383491be6b2080816bd3ba9df69d102aa06",
+      "size": 304538
     }
   ]
 }
