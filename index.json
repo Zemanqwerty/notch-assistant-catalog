@@ -32,10 +32,10 @@
       "id": "dev.notchassistant.menu-bar",
       "title": "Иконки строки меню",
       "description": "Переместите редко используемые иконки влево от разделителя. Стрелка в строке меню скрывает и раскрывает всю группу.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "apiVersion": 1,
-      "sha256": "32aac0101637ba137ac239df6a13a383491be6b2080816bd3ba9df69d102aa06",
-      "size": 304538
+      "sha256": "a4c5ac37ada22cbc0a3ec36b59cb8df476b061f2406bbcbad8fb39ac316cc249",
+      "size": 266298
     }
   ]
 }
